@@ -12,7 +12,7 @@
    BuildTech is recommended to be played with ALL BuildCraft modules for a unique and enjoyable experience... I am serious.
 
 ###Version
-   BuildTech was first released for 1.7.x, though it was never ported to BC 7.0.x because of reasons. BuildTech will, however, finally be released for BC 7.2.0, which means that the Minecraft requirement for the add-on is 1.8.9 .
+   BuildTech was first released for 1.7.x, though it was never ported to BC 7.0.x because of reasons. BuildTech will, however, finally be released for BC 7.2.0, which means that the Minecraft requirement for the add-on is 1.8.9 . HOWEVER, BuildTech is still not finished and will not likely be finished unless I have the time in order to continue working on the add-on.
 
 ###Changes to BuildCraft
-   There have been many changes to the gameplay aspect in BuildCraft, especially for the machines, such as the Quarry. 
+   There have been many changes to the gameplay aspect in BuildCraft, especially for the machines, such as the Quarry. There have also been changes for the gears, making it harder to create the gears which are required for ALL machines.
