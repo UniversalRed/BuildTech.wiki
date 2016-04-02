@@ -22,3 +22,10 @@ Here is the Hammer's Recipe:
 
 These are the recipes:
 ![](http://i.imgur.com/Lhqoc0N.png)
+
+##Wires
+   There are 3 different Wires, Iron, Gold and Diamond and Emerald. The Iron Wires are used for the Iron Containers currently.
+![](http://i.imgur.com/ZR2pqiq.png)
+NOTICE: Place the desired metal in for the desired wire type [i.e. iron -> iron wire, gold -> gold wire, etc.]
+
+   ATTENTION: THE IRON WIRES ARE CURRENTLY THE ONLY ONES THAT ARE WORTH MAKING! DON'T WASTE YOUR RESOURCES ON THE OTHER WIRES OR ELSE IT'LL BE WORTHLESS!
