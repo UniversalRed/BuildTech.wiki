@@ -1,4 +1,4 @@
-#Welcome to the BuildTech wiki!
+#Welcome to the BuildTech Wiki!
 
 ###About
    BuildTech is an add-on for the popular mod called BuildCraft. This add-on is dedicated to making BuildCraft harder and making the mod a more enjoyable experience for players who feel that BuildCraft by itself is too easy. This add-on is created by UniversalRed.
@@ -8,4 +8,11 @@
 ###License
    BuildTech uses the MMPL License. For more information please check out the LICENSE.md that is found in the GitHub repository.
 
+###Dependencies
+   BuildTech is recommended to be played with ALL BuildCraft modules for a unique and enjoyable experience... I am serious.
 
+###Version
+   BuildTech was first released for 1.7.x, though it was never ported to BC 7.0.x because of reasons. BuildTech will, however, finally be released for BC 7.2.0, which means that the Minecraft requirement for the add-on is 1.8.9 .
+
+###Changes to BuildCraft
+   There have been many changes to the gameplay aspect in BuildCraft, especially for the machines, such as the Quarry. 
