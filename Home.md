@@ -1,5 +1,7 @@
 #Welcome to the BuildTech Wiki!
 
+##General Information
+
 ###About
    BuildTech is an add-on for the popular mod called BuildCraft. This add-on is dedicated to making BuildCraft harder and making the mod a more enjoyable experience for players who feel that BuildCraft by itself is too easy. This add-on is created by UniversalRed.
 
@@ -16,3 +18,5 @@
 
 ###Changes to BuildCraft
    There have been many changes to the gameplay aspect in BuildCraft, especially for the machines, such as the Quarry. There have also been changes for the gears, making it harder to create the gears which are required for ALL machines.
+
+
