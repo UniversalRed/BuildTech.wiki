@@ -9,6 +9,8 @@ Here is the Hammer's Recipe:
 ##Metal Plates
    In BuildTech 1.1.0A, there are 4 main plates that will be necessary in order to create any form of machines. These are the Iron Plate, Gold Plate, Diamond Plate and the Emerald Plate. Iron Plates are heavily used so make sure to mine!
 
+   The crafting recipe for the plates is the standard recipe that all mods use: 4 metals that are the same in a square-shape on the Crafting Grid.
+
 ##Axles
    In BuildTech, in order to build BuildCraft Gears [i.e. Wood, Stone, Iron, Gold and Diamond], you will first have to create the axles before creating the actual gears themselves. Here are the recipes for each axle [From WOOD to DIAMOND]:
 ![](http://i.imgur.com/hBxWQNd.png)
